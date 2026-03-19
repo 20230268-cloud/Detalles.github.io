@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eduardo & Lupita 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Poppins', sans-serif;
+
+  /* FONDO */
+  background: url('fondo.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+/* CONTENEDOR CELULAR */
+.container{
+  width:100%;
+  max-width:390px;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* TARJETA */
+.card{
+  background:#7fa8d6;
+  padding:40px 20px;
+  border-radius:25px;
+  color:white;
+  width:85%;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* TITULO */
+h1{
+  font-family:'Playfair Display', serif;
+  font-size:26px;
+  margin-bottom:20px;
+  line-height:1.2;
+}
+
+/* NOMBRES */
+.names{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:20px 0;
+  font-size:16px;
+}
+
+/* CORAZÓN */
+.heart-btn{
+  width:60px;
+  height:60px;
+  background:white;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  cursor:pointer;
+  animation: pulse 1.2s infinite;
+}
+
+.heart-btn span{
+  color:red;
+  font-size:24px;
+}
+
+/* FECHA */
+.date{
+  margin-top:15px;
+  font-size:14px;
+}
+
+/* ANIMACIÓN */
+@keyframes pulse{
+  0%{ transform:scale(1); }
+  50%{ transform:scale(1.2); }
+  100%{ transform:scale(1); }
+}
+
+/* MOÑO */
+.bow{
+  margin-top:20px;
+  font-size:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="card">
+    
+    <h1>
+      <span style="font-style: italic;">Feliz</span><br>
+      2 Meses
+    </h1>
+
+    <div class="names">
+      <span>Eduardo</span>
+
+      <div class="heart-btn" onclick="nextPage()">
+        <span>❤️</span>
+      </div>
+
+      <span>Lupita</span>
+    </div>
+
+    <div class="date">26.01.2026</div>
+
+    <div class="bow">🎀</div>
+
+  </div>
+
+</div>
+
+<script>
+function nextPage(){
+  alert("Aquí irá la siguiente pantalla 💖");
+}
+</script>
+
+</body>
+</html>
